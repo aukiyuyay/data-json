@@ -1,0 +1,182 @@
+[
+  {
+    "id": "WO-001",
+    "name": "Full Body Burn",
+    "description": "Een intensieve full body workout die kracht en conditie combineert met lichaamsgewicht- en cardio-oefeningen.",
+    "durationMinutes": 45,
+    "isActive": true,
+    "createdDate": "2023-01-15",
+    "imageUrl": "https://example.com/images/workouts/full-body-burn.jpg",
+    "difficulty": "Beginner",
+    "equipment": ["Mat", "Dumbbells"],
+    "trainer": {
+      "id": "TR-001",
+      "name": "Laura Peeters",
+      "yearsOfExperience": 6,
+      "isCertified": true,
+      "profileImageUrl": "https://example.com/images/trainers/laura-peeters.jpg"
+    }
+  },
+  {
+    "id": "WO-002",
+    "name": "HIIT Explosion",
+    "description": "Een high-intensity interval training gericht op vetverbranding en cardiovasculaire conditie.",
+    "durationMinutes": 30,
+    "isActive": true,
+    "createdDate": "2022-11-02",
+    "imageUrl": "https://example.com/images/workouts/hiit-explosion.jpg",
+    "difficulty": "Advanced",
+    "equipment": ["Kettlebell"],
+    "trainer": {
+      "id": "TR-002",
+      "name": "Kevin Maes",
+      "yearsOfExperience": 10,
+      "isCertified": true,
+      "profileImageUrl": "https://example.com/images/trainers/kevin-maes.jpg"
+    }
+  },
+  {
+    "id": "WO-003",
+    "name": "Yoga Flow",
+    "description": "Een rustgevende yoga sessie die focust op flexibiliteit, ademhaling en mentale ontspanning.",
+    "durationMinutes": 60,
+    "isActive": true,
+    "createdDate": "2021-06-18",
+    "imageUrl": "https://example.com/images/workouts/yoga-flow.jpg",
+    "difficulty": "Beginner",
+    "equipment": ["Yoga mat"],
+    "trainer": {
+      "id": "TR-003",
+      "name": "Sanne Verbeek",
+      "yearsOfExperience": 8,
+      "isCertified": true,
+      "profileImageUrl": "https://example.com/images/trainers/sanne-verbeek.jpg"
+    }
+  },
+  {
+    "id": "WO-004",
+    "name": "Strength Builder",
+    "description": "Krachttraining gericht op spieropbouw met focus op compound oefeningen.",
+    "durationMinutes": 50,
+    "isActive": true,
+    "createdDate": "2022-03-09",
+    "imageUrl": "https://example.com/images/workouts/strength-builder.jpg",
+    "difficulty": "Intermediate",
+    "equipment": ["Barbell", "Dumbbells"],
+    "trainer": {
+      "id": "TR-004",
+      "name": "Tom Willems",
+      "yearsOfExperience": 12,
+      "isCertified": true,
+      "profileImageUrl": "https://example.com/images/trainers/tom-willems.jpg"
+    }
+  },
+  {
+    "id": "WO-005",
+    "name": "Core Crusher",
+    "description": "Een gerichte core workout om buik- en rugspieren te versterken.",
+    "durationMinutes": 25,
+    "isActive": true,
+    "createdDate": "2023-05-22",
+    "imageUrl": "https://example.com/images/workouts/core-crusher.jpg",
+    "difficulty": "Intermediate",
+    "equipment": ["Mat"],
+    "trainer": {
+      "id": "TR-001",
+      "name": "Laura Peeters",
+      "yearsOfExperience": 6,
+      "isCertified": true,
+      "profileImageUrl": "https://example.com/images/trainers/laura-peeters.jpg"
+    }
+  },
+  {
+    "id": "WO-006",
+    "name": "Bootcamp Challenge",
+    "description": "Een outdoor bootcamp workout met afwisselende kracht- en conditieoefeningen.",
+    "durationMinutes": 60,
+    "isActive": false,
+    "createdDate": "2020-09-14",
+    "imageUrl": "https://example.com/images/workouts/bootcamp-challenge.jpg",
+    "difficulty": "Advanced",
+    "equipment": ["None"],
+    "trainer": {
+      "id": "TR-005",
+      "name": "Ruben Janssens",
+      "yearsOfExperience": 15,
+      "isCertified": false,
+      "profileImageUrl": "https://example.com/images/trainers/ruben-janssens.jpg"
+    }
+  },
+  {
+    "id": "WO-007",
+    "name": "Upper Body Sculpt",
+    "description": "Workout gericht op borst, schouders en armen voor meer kracht en definitie.",
+    "durationMinutes": 40,
+    "isActive": true,
+    "createdDate": "2022-07-01",
+    "imageUrl": "https://example.com/images/workouts/upper-body-sculpt.jpg",
+    "difficulty": "Intermediate",
+    "equipment": ["Dumbbells", "Resistance Bands"],
+    "trainer": {
+      "id": "TR-004",
+      "name": "Tom Willems",
+      "yearsOfExperience": 12,
+      "isCertified": true,
+      "profileImageUrl": "https://example.com/images/trainers/tom-willems.jpg"
+    }
+  },
+  {
+    "id": "WO-008",
+    "name": "Lower Body Power",
+    "description": "Focus op benen en billen met zware en explosieve oefeningen.",
+    "durationMinutes": 45,
+    "isActive": true,
+    "createdDate": "2021-10-27",
+    "imageUrl": "https://example.com/images/workouts/lower-body-power.jpg",
+    "difficulty": "Advanced",
+    "equipment": ["Barbell", "Leg Press"],
+    "trainer": {
+      "id": "TR-002",
+      "name": "Kevin Maes",
+      "yearsOfExperience": 10,
+      "isCertified": true,
+      "profileImageUrl": "https://example.com/images/trainers/kevin-maes.jpg"
+    }
+  },
+  {
+    "id": "WO-009",
+    "name": "Mobility & Stretch",
+    "description": "Een rustige sessie die mobiliteit en herstel bevordert na intensieve trainingen.",
+    "durationMinutes": 35,
+    "isActive": true,
+    "createdDate": "2023-08-12",
+    "imageUrl": "https://example.com/images/workouts/mobility-stretch.jpg",
+    "difficulty": "Beginner",
+    "equipment": ["Foam Roller"],
+    "trainer": {
+      "id": "TR-003",
+      "name": "Sanne Verbeek",
+      "yearsOfExperience": 8,
+      "isCertified": true,
+      "profileImageUrl": "https://example.com/images/trainers/sanne-verbeek.jpg"
+    }
+  },
+  {
+    "id": "WO-010",
+    "name": "Cardio Endurance",
+    "description": "Een cardio workout die focust op uithoudingsvermogen en hartgezondheid.",
+    "durationMinutes": 50,
+    "isActive": true,
+    "createdDate": "2022-02-20",
+    "imageUrl": "https://example.com/images/workouts/cardio-endurance.jpg",
+    "difficulty": "Intermediate",
+    "equipment": ["Treadmill", "Bike"],
+    "trainer": {
+      "id": "TR-006",
+      "name": "Nina Claes",
+      "yearsOfExperience": 7,
+      "isCertified": false,
+      "profileImageUrl": "https://example.com/images/trainers/nina-claes.jpg"
+    }
+  }
+]
